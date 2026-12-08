@@ -1,0 +1,5 @@
+name: "x_offer_eligibility_check"
+title: "X offer eligibility check"
+description: "Check an X post about a free trial, credits, program or hackathon against the official terms and the user's existing accounts before applying or claiming anything."
+category: "Work and knowledge"
+include_in_prompt: true
